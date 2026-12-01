@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>FLORA — repositório</title>
+<meta name="description" content="Página do repositório." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body class="loading">
+
+<!-- =====================================================================
+     EDITE AQUI: nome, descrição, links, recursos e stack do seu repositório.
+     Todo o texto da página vem do objeto CONFIG, no começo do script.js.
+     ===================================================================== -->
+
+<canvas id="flora" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"></div><div class="cursor-dot" aria-hidden="true"></div>
+
+<div id="loader" aria-hidden="true">
+  <div class="l-name" data-bind="brand"></div>
+  <div class="l-count">000</div>
+  <div class="l-bar"><i></i></div>
+</div>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="frame">
+      <div class="fade-in">
+        <a class="brand hoverable" id="brand" href="#inicio" data-bind="brand"></a>
+        <span class="ver" data-bind="version"></span>
+      </div>
+
+      <nav class="fade-in">
+        <a class="hoverable" href="#sobre"><span data-t="sobre">sobre</span><b>↗</b></a>
+        <a class="hoverable" href="#recursos"><span data-t="recursos">recursos</span><b>↗</b></a>
+        <a class="hoverable" href="#stack"><span data-t="stack">stack</span><b>↗</b></a>
+        <a class="hoverable" data-bind-href="url" target="_blank" rel="noopener"><span data-t="github">github</span><b>↗</b></a>
+      </nav>
+
+      <h1 class="headline">
+        <span class="ln"><span data-bind="h1"></span></span>
+        <span class="ln"><span data-bind="h2"></span></span>
+        <span class="ln"><span><em data-bind="h3"></em><span class="sl">//</span><span data-bind="h4"></span></span></span>
+        <span class="ln"><span data-bind="h5"></span></span>
+      </h1>
+
+      <div class="side fade-in">
+        <div class="side-top">
+          <div class="badge hoverable" id="rebloom" title="florescer de novo">
+            <svg viewBox="0 0 100 100"><defs><path id="circ" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs>
+              <text><textPath href="#circ" textLength="232" lengthAdjust="spacing">FLORESCER • DE NOVO • FLORESCER • DE NOVO •</textPath></text></svg>
+            <div class="core">✿</div>
+          </div>
+          <span data-bind="tag"></span>
+        </div>
+        <p data-bind="description"></p>
+        <a class="pill hoverable magnet" data-bind-href="url" target="_blank" rel="noopener">ver no github <span>↗</span></a>
+      </div>
+
+      <div class="scrollhint fade-in">role <i></i></div>
+      <div class="coords fade-in" id="coords">x 000<br>y 000<br>— petals 00</div>
+    </div>
+    <div class="glow"></div>
+  </section>
+
+  <div class="marquee"><div class="track" id="track"></div></div>
+
+  <section class="sec" id="sobre">
+    <div class="label reveal">( 01 ) — sobre</div>
+    <p class="big" id="about"></p>
+  </section>
+
+  <section class="sec" id="recursos">
+    <div class="label reveal">( 02 ) — recursos</div>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <section class="sec" id="stack">
+    <div class="label reveal">( 03 ) — stack</div>
+    <div class="chips" id="chips"></div>
+  </section>
+
+  <section class="sec" id="instalar">
+    <div class="label reveal">( 04 ) — começar</div>
+    <div class="term reveal">
+      <div class="term-top"><i></i><i></i><i></i><span>~/terminal</span><button class="copy hoverable" id="copy">copiar</button></div>
+      <pre id="term"><span class="caret"></span></pre>
+    </div>
+  </section>
+
+  <footer>
+    <div class="end reveal" data-bind="footer"></div>
+    <div class="foot">
+      <span data-bind="brand"></span>
+      <a class="hoverable" data-bind-href="url" target="_blank" rel="noopener" data-bind="repo"></a>
+      <span data-bind="license"></span>
+      <a class="hoverable" href="#inicio">voltar ao topo ↑</a>
+    </div>
+  </footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
